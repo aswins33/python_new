@@ -15,5 +15,5 @@ for kav in f:
         for ash in range(2,kav):
             if kav%ash == 0:
                   break
-         else:
+        else:
             print(kav,end=" ")
